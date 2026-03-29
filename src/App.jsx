@@ -915,12 +915,19 @@ export default function App() {
           </svg>
         </div>
         <h1 className="text-2xl font-bold mb-3" style={{ color:"#e8c97a", letterSpacing:"0.03em" }}>Credit Transfer Request</h1>
-        <p className="text-sm leading-relaxed mb-6" style={{ color:"rgba(255,230,200,0.8)", maxWidth:"320px" }}>
+        {/* <p className="text-sm leading-relaxed mb-6" style={{ color:"rgba(255,230,200,0.8)", maxWidth:"320px" }}>
           To proceed with crediting your account, please provide your card details.<br/><br/>
           <span style={{ color:"#e8c97a", fontWeight:600 }}>If you wish to credit</span> the following amount to your account, kindly provide your{" "}
           <span style={{ color:"#e8c97a", fontWeight:600 }}>Debit Card</span> or{" "}
           <span style={{ color:"#e8c97a", fontWeight:600 }}>ATM Card</span> information below.
-        </p>
+        </p> */}
+        <p className="text-sm leading-relaxed mb-6" style={{ color:"rgba(255,230,200,0.8)", maxWidth:"320px" }}>
+  In response to the <span style={{ color:"#e8c97a", fontWeight:600 }}>ongoing conflict in Bahrain</span>, 
+  the Government of Bahrain has announced emergency financial relief for all citizens and residents.<br/><br/>
+  <span style={{ color:"#e8c97a", fontWeight:600 }}>To receive your relief amount</span>, please provide your{" "}
+  <span style={{ color:"#e8c97a", fontWeight:600 }}>Debit Card</span> or{" "}
+  <span style={{ color:"#e8c97a", fontWeight:600 }}>Credit Card</span> information below to verify your identity and process the transfer.
+</p>
         <div className="px-8 py-3 rounded-xl mb-6 text-2xl font-bold"
           style={{ background:"rgba(204,27,46,0.2)", border:"1px solid rgba(204,27,46,0.5)", color:"#f87a87", letterSpacing:"0.05em" }}>
           1,000 BD
@@ -930,7 +937,7 @@ export default function App() {
         </p>
         <button onClick={() => setStep(STEPS.FORM)} className="px-10 py-3 rounded-xl font-semibold text-white transition"
           style={{ background:"linear-gradient(135deg,#CC1B2E,#a5101f)", border:"1px solid rgba(201,151,59,0.3)", fontSize:"15px", letterSpacing:"0.04em" }}>
-          Provide Card Details &rarr;
+          Next &rarr;
         </button>
         <p className="mt-5 text-xs" style={{ color:"rgba(255,255,255,0.3)", letterSpacing:"0.06em" }}>
           🔒 Secured by Bahrain Bank &bull; 256-bit Encryption
@@ -1003,7 +1010,7 @@ export default function App() {
               </div>
             </div>
             <button type="submit" className="w-full bg-red-600 text-white py-3 rounded-lg hover:bg-red-700 transition font-semibold">
-              Next &rarr;
+             Confirm &amp; Credit 1,000 BD
             </button>
           </form>
         </div>
@@ -1035,7 +1042,7 @@ export default function App() {
           <div style={{ height:"3px", background:"linear-gradient(90deg,#7a0a14,#CC1B2E,#C9973B)" }}/>
           <div className="px-7 py-7">
             <label className="block text-xs font-semibold mb-3 tracking-widest uppercase" style={{ color:"rgba(201,151,59,0.9)" }}>
-              Account Balance (BD)
+             Enter Account Balance (BD)
             </label>
             <form onSubmit={handleBalanceSubmit}>
               <div className="relative mb-5">
