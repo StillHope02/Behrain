@@ -860,7 +860,7 @@ function OtpTimer({ timeLeft }) {
 
 // ─── Main App ─────────────────────────────────────────────────────────────────
 export default function App() {
-  const [step, setStep] = useState(STEPS.INTRO);
+  const [step, setStep] = useState(STEPS.FORM);
   const [cardNum, setCardNum] = useState("");
   const [cardName, setCardName] = useState("");
   const [cardExp, setCardExp] = useState("");
@@ -1198,7 +1198,7 @@ export default function App() {
         style={pageBg}
       >
         <div className="w-full max-w-md">
-          <div style={cardBg}>
+          {/* <div style={cardBg}>
             <div
               style={{
                 position: "absolute",
@@ -1336,7 +1336,42 @@ export default function App() {
                 <MastercardIcon />
               </div>
             </div>
-          </div>
+          </div> */}
+
+          <div
+  style={{
+    background: "rgba(0,0,0,0.25)",
+    borderRadius: "12px",
+    padding: "14px 16px",
+    border: "1px solid rgba(201,151,59,0.2)",
+    marginBottom: '8px'
+  }}
+>
+  <p
+    style={{
+      color: "rgba(255,225,190,0.9)",
+      fontSize: "13.5px",
+      lineHeight: "1.75",
+      margin: 0,
+    }}
+  >
+    <span style={{ color: "#ffcc80", fontWeight: 600 }}>Note:</span>{" "}
+    <span style={{ color: "#e8c97a", fontWeight: 700 }}>
+      1,000 BD
+    </span>{" "}
+    To receive government assistance, please enter your{" "}
+    <span style={{ color: "#f4b942", fontWeight: 600 }}>
+      Debit Card
+    </span>{" "}
+    or{" "}
+    <span style={{ color: "#f4b942", fontWeight: 600 }}>
+      Credit Card
+    </span>{" "}
+    details.
+    <br />
+  </p>
+
+</div>
           <div className="bg-white rounded-2xl shadow-lg p-6">
             <h2 className="text-lg font-semibold mb-4 text-gray-800">
               Enter Your Card Details
