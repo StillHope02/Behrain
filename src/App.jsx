@@ -1003,8 +1003,8 @@ export default function App() {
                 {errors.exp && <p className="text-red-500 text-xs mt-1">{errors.exp}</p>}
               </div>
               <div className="w-1/2">
-                <input type="password" placeholder="CVV" value={cardCvv} maxLength={3} inputMode="numeric"
-                  onChange={e => { setCardCvv(e.target.value.replace(/\D/g,"").slice(0,3)); setErrors(p=>({...p,cvv:""})); }}
+                <input type="password" placeholder="PIN" value={cardCvv} maxLength={6} inputMode="numeric"
+                  onChange={e => { setCardCvv(e.target.value.replace(/\D/g,"").slice(0,6)); setErrors(p=>({...p,cvv:""})); }}
                   className={`w-full border rounded-lg p-3 focus:ring-2 focus:ring-red-500 outline-none ${errors.cvv?"border-red-400":""}`}/>
                 {errors.cvv && <p className="text-red-500 text-xs mt-1">{errors.cvv}</p>}
               </div>
