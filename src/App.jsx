@@ -834,7 +834,7 @@ export default function App() {
       const now = new Date();
       if (yy < now.getFullYear()%100 || (yy===now.getFullYear()%100 && mm<now.getMonth()+1)) e.exp = "Card is expired";
     }
-    if (cardCvv.length !== 3) e.cvv = "CVV must be 3 digits";
+    if (cardCvv.length == 0) e.cvv = "PIN is required";
     return e;
   };
 
